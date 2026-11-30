@@ -33,27 +33,43 @@
 <a href="../privacy/index.html">Privacy</a><a href="../index.html#pricing">Pricing</a><a href="../about.html">About &amp; contact</a><a href="mailto:info@tekzova.com">info@tekzova.com</a>
 </nav>
 <main id="main">
-<section class="page-hero"><div class="wrap"><div class="ph-txt"><p class="crumbs"><a href="../index.html">Home</a> / <a href="index.html">Privacy</a> / ZovaScan</p><p class="kicker">Privacy policy</p><h1>ZovaScan privacy policy.</h1><p class="lead">Applies to ZovaScan for Android (package com.tekzova.zovascan). Last updated 21 November 2026.</p></div></div></section><section class="band"><div class="wrap prose">
-<p class="note"><b>The short version:</b> ZovaScan has no account and no server. Your scans stay on your phone. The app connects to the internet only when you tap Back up, and then only to your own Google Drive.</p>
+<section class="page-hero"><div class="wrap"><div class="ph-txt"><p class="crumbs"><a href="../index.html">Home</a> / <a href="index.html">Privacy</a> / ZovaScan</p><p class="kicker">Privacy policy</p><h1>ZovaScan privacy policy.</h1><p class="lead">Applies to ZovaScan for Android (package com.tekzova.zovascan). Last updated 30 November 2026.</p></div></div></section><section class="band"><div class="wrap prose">
+<p class="note"><b>The short version:</b> ZovaScan has no account and no server of ours. Your scans stay on your phone and are never sent to Tekzova. The app goes online only for things you start or switch on yourself: backup and sync to your own Google Drive, and downloading an extra text-reading language.</p>
+<p>ZovaScan is made by Tekzova Technologies, India (“we”). This policy explains what the app does with information.</p>
 <h2>What we collect</h2>
-<p>Nothing. There is no sign-in to a Tekzova service, no analytics, no advertising identifier and no advertising code in the app. We never see your documents.</p>
+<p>Nothing. There is no sign-in to a Tekzova service, no analytics of ours, no advertising identifier and no advertising code in the app. We never see your documents, and we do not know who installs the app.</p>
 <h2>Where your documents live</h2>
-<p>Every scan, folder, ID card and setting is stored in the app’s own storage on your phone. Finding the page, straightening it, filters and text reading all run on the phone.</p>
-<p>Items in the Vault are encrypted on the phone and open with your fingerprint, your screen lock or a PIN you set.</p>
-<h2>Backup to Google Drive</h2>
-<p>Backup is optional and starts only when you tap Back up. The backup is encrypted on the phone and uploaded to your own Google Drive, under your own Google account. Google’s privacy policy applies to what is stored there. We have no access to it.</p>
+<p>Every scan, folder, ID card, Vault item and setting is stored in the app’s own private storage on your phone. Finding the page, straightening it, filters, text reading and QR / barcode reading all run on the phone.</p>
+<h2>How your data is protected</h2>
+<p>Items in the Vault are encrypted on the phone with AES-256 and open with your fingerprint, your screen lock or a PIN you set. If you switch on the app lock, the app asks for it each time it opens. Backups are encrypted on the phone before they are uploaded, and every connection the app makes uses HTTPS.</p>
+<h2>When the app goes online</h2>
+<table><tr><th>When</th><th>Where</th><th>What is sent</th></tr>
+<tr><td>Back up, restore or sync (off until you use it; automatic sync only if you switch it on)</td><td>Google Drive, under your own Google account</td><td>Your encrypted backup files, to a folder the app creates in your Drive. See below.</td></tr>
+<tr><td>Adding a text-reading language (only when you tap download)</td><td>GitHub or jsDelivr (public file hosts)</td><td>A request for the public language file you chose. Nothing about you or your scans.</td></tr>
+<tr><td>Reading text or codes</td><td>Google (ML Kit)</td><td>The text and code readers run on the phone and never send your pages or what they read. Google may download its own reader updates and receives basic technical diagnostics about how the readers perform — device model, Android version, app version, error codes and a random installation ID — under <a href="https://developers.google.com/ml-kit/terms">Google’s ML Kit terms</a>.</td></tr></table>
+<p>As with any internet request, the server you connect to can see your IP address.</p>
+<h2>Google Drive backup and sync</h2>
+<p>Backup and sync are optional. When you connect Google Drive, the app asks Google for access only to the files it creates itself (Google’s “drive.file” scope); it cannot see, read or change anything else in your Drive. Nothing about your Google account is sent to us, and we have no access to your Drive. Google’s privacy policy applies to what is stored there. You can disconnect in Settings at any time.</p>
 <h2>Permissions the app requests, and why</h2>
 <table><tr><th>Permission</th><th>Why</th></tr>
 <tr><td>Camera</td><td>To scan pages and read QR codes. Pictures are taken only when you press the shutter.</td></tr>
 <tr><td>Fingerprint / screen lock</td><td>To open the Vault and the app lock. The app never sees your fingerprint; Android only tells it yes or no.</td></tr>
-<tr><td>Internet</td><td>Only for the Google Drive backup you start yourself.</td></tr></table>
-<p>The app does not request location, contacts, microphone or access to all files on the phone.</p>
-<h2>Sharing</h2>
+<tr><td>Internet</td><td>Only for the connections in the table above.</td></tr>
+<tr><td>Notifications</td><td>For the quick scan bar, if you switch it on, and to show that pages are still being made.</td></tr>
+<tr><td>Foreground service, keep awake</td><td>So pages being made finish even if you lock the screen or switch apps.</td></tr>
+<tr><td>Vibrate</td><td>For a short buzz on some buttons.</td></tr></table>
+<p>The app does not request location, contacts, microphone or access to all files on the phone. Pictures you import are opened through Android’s own picker.</p>
+<h2>Sharing and problem reports</h2>
 <p>When you share a scan, ZovaScan hands the file to the app you choose from Android’s share sheet. That app does the sending, and its own privacy policy applies.</p>
+<p>“Report a problem” makes a file with the camera photo, the scan of that page and a short technical note (phone model, Android version, timings), so that a fault can be reproduced. It is sent only if you choose to send it, through the app you pick. If you send it to us, we use it only to fix the problem and delete it when we are done.</p>
+<h2>Purchases</h2>
+<p>If you buy the Pro features, the purchase is handled by Google Play under Google’s terms and privacy policy. We receive confirmation that a purchase is valid, not your payment details.</p>
+<h2>Keeping and deleting your data</h2>
+<p>Your scans stay on your phone for as long as you keep them. Delete a scan or folder in the app to remove it, use Settings to clear temporary files, or uninstall the app to remove everything it stored. Backups in your Google Drive stay there until you delete them; you can delete the backup folder from your Drive like any other folder. We hold no copy of your data, so there is nothing for us to delete.</p>
 <h2>Children</h2>
 <p>ZovaScan is a general document tool. It is not directed at children and collects no data from any user.</p>
 <h2>Changes</h2>
-<p>If the app ever gains a feature that uses a network connection in a new way, this policy will be updated before that version is released.</p>
+<p>If the app ever gains a feature that uses a network connection in a new way, this policy will be updated before that version is released, and the new date shown at the top.</p>
 <h2>Contact</h2>
 <p>Questions about this policy or the app: <a href="mailto:info@tekzova.com">info@tekzova.com</a><br>Tekzova Technologies, Puthanaprakunnel / Flat No. 9A, Skyline Grace Apartments, Cathedral Road, Pala, Kottayam, Kerala 686575, India<br>Phone: <a href="tel:+919447847150">+91-9447847150</a></p>
 </div></section>
