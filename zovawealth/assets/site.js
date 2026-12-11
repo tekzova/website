@@ -4,7 +4,7 @@
 var OGW_DOWNLOADS = {
   windows: 'downloads/ZovaWealth_3.0.0_x64-setup.exe',   // put the installer in /downloads on the server
   android: 'https://play.google.com/store/apps/details?id=com.tekzova.zovawealth',
-  msstore: 'https://apps.microsoft.com/search?query=ZovaWealth'   // replace with the Store listing URL (apps.microsoft.com/detail/...) once published
+  msstore: 'https://apps.microsoft.com/detail/9P3XHSVR0M6V'
 };
 
 (function () {
