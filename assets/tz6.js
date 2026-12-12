@@ -25,20 +25,11 @@
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { ddSet(false); if (dd.contains(document.activeElement)) document.activeElement.blur(); } });
   }
 
-  // explainer animations: run only while on screen; numbers count up once
-  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  function fmt(v, el) { var dec = +el.getAttribute('data-dec') || 0; if (el.hasAttribute('data-in')) return Math.round(v).toLocaleString('en-IN'); return dec ? v.toFixed(dec) : String(Math.round(v)); }
-  function countUp(el) {
-    if (el._done) return; el._done = true; var to = parseFloat(el.getAttribute('data-count')); if (reduce || !to) { el.textContent = fmt(to, el); return; }
-    var t0 = null, dur = 1400; function step(t) { if (!t0) t0 = t; var k = Math.min(1, (t - t0) / dur); k = 1 - Math.pow(1 - k, 3); el.textContent = fmt(to * k, el); if (k < 1) requestAnimationFrame(step); }
-    requestAnimationFrame(step);
-  }
-  var ans = document.querySelectorAll('.an'), counts = document.querySelectorAll('[data-count]');
+  // explainer animations: run only while on screen
+  var ans = document.querySelectorAll('.an');
   if ('IntersectionObserver' in window) {
     var ao = new IntersectionObserver(function (es) { es.forEach(function (e) { e.target.classList.toggle('play', e.isIntersecting); }); }, { threshold: 0.35 });
     [].forEach.call(ans, function (a) { ao.observe(a); });
-    var co = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { countUp(e.target); co.unobserve(e.target); } }); }, { threshold: 0.6 });
-    [].forEach.call(counts, function (c) { co.observe(c); });
   } else { [].forEach.call(ans, function (a) { a.classList.add('play'); }); }
 
   // lightbox for screenshots
