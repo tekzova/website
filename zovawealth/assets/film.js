@@ -32,8 +32,8 @@
     { d: 7500, cap: 'Most money apps fix that by asking for your <b>PAN, OTP and email access</b> — then keep your financial life on their server.' },
     { d: 5500, cap: '<b>ZovaWealth</b> cuts the cord. It reads your statements on your own phone or PC. Nothing is uploaded.' },
     { d: 8000, cap: 'In seconds, one honest picture: every fund, deposit, policy and loan — for the whole family.' },
-    { d: 8000, cap: 'Then it works like a planner: goals, retirement, tax-season reports and a straight answer on that policy.' },
-    { d: 6500, cap: 'Download it free. <b>Every feature is unlocked for 14 days.</b>' }
+    { d: 8000, cap: 'Then it helps you plan: goals, retirement, a tax-year countdown and a clear answer on that policy.' },
+    { d: 6500, cap: 'Download it free. <b>The core stays free for good.</b>' }
   ];
 
   function daysToMarch31() {
@@ -139,7 +139,7 @@
         '<image class="pop" href="' + ICON + '" x="345" y="56" width="110" height="110"/>' +
         '<text x="400" y="222" text-anchor="middle" font-size="44" font-weight="800" fill="#fff" style="font-variation-settings:\'wdth\' 116">Zova<tspan fill="#F3C969">Wealth</tspan></text>' +
         '<text x="400" y="258" text-anchor="middle" font-size="18" fill="#A9BBD1">Your Wealth. Your Data. Your Privacy.</text>' +
-        '<rect x="232" y="290" width="336" height="44" rx="22" fill="#D9A441"/><text x="400" y="318" text-anchor="middle" font-size="16" font-weight="800" fill="#1B1206">Free download — 14 days, all features</text>' +
+        '<rect x="232" y="290" width="336" height="44" rx="22" fill="#D9A441"/><text x="400" y="318" text-anchor="middle" font-size="16" font-weight="800" fill="#1B1206">Free download · core free for good</text>' +
         '<text x="400" y="368" text-anchor="middle" font-size="14" fill="#A9BBD1">Android phones and Windows PCs • tekzova.com/zovawealth</text>' +
       '</g>' +
       '</svg>';
