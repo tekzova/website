@@ -30,7 +30,7 @@
     var inner = st(id, css) + chips +
       '<g class="k" style="animation-name:' + id + 'left"><text x="20" y="150" font-size="13" fill="' + M + '">5 statements read</text><text x="20" y="172" font-size="13" fill="' + M + '">on this device</text><text x="20" y="206" font-size="15" fill="' + G + '" font-weight="800">0 uploaded</text><text x="20" y="240" font-size="12" fill="' + M + '">No login. No server.</text></g>' +
       '<rect x="250" y="40" width="370" height="320" rx="16" fill="' + N2 + '" stroke="' + N3 + '"/>' +
-      '<text x="274" y="76" font-size="12" fill="' + M + '" font-weight="700">NET WORTH — WHOLE FAMILY</text>' +
+      '<text x="274" y="76" font-size="12" fill="' + M + '" font-weight="700">NET WORTH · WHOLE FAMILY</text>' +
       '<text class="k" style="animation-name:' + id + 'n0" x="274" y="118" font-size="34" font-weight="800" fill="' + W + '">₹0</text>' +
       '<text class="k" style="animation-name:' + id + 'n1" x="274" y="118" font-size="34" font-weight="800" fill="' + W + '">₹1,60,96,935</text>' +
       '<text class="k" style="animation-name:' + id + 'n2" x="274" y="118" font-size="34" font-weight="800" fill="' + W + '">₹2,75,28,343</text>' +
@@ -100,9 +100,9 @@
       '<path class="k" style="animation-name:' + id + 'idx" d="M60 206 C 150 196, 240 184, 320 160 S 480 108, 590 82" fill="none" stroke="' + P + '" stroke-width="3" stroke-dasharray="700" stroke-dashoffset="700" pathLength="700"/>' +
       '<path class="k" style="animation-name:' + id + 'you" d="M60 206 C 150 200, 240 194, 320 178 S 480 150, 590 126" fill="none" stroke="' + G + '" stroke-width="3" stroke-dasharray="700" stroke-dashoffset="700" pathLength="700"/>' +
       '<text x="468" y="76" font-size="12" fill="' + P + '" font-weight="700">Nifty Midcap 150 · 17.9%</text><text x="470" y="148" font-size="12" fill="' + G + '" font-weight="700">Your fund · -0.6%</text>' +
-      '<g class="k" style="animation-name:' + id + 'v"><rect x="300" y="64" width="170" height="26" rx="13" fill="' + G2 + '"/><text x="385" y="82" text-anchor="middle" font-size="12" font-weight="800" fill="' + N + '">Trailing its index — review</text></g>' +
+      '<g class="k" style="animation-name:' + id + 'v"><rect x="300" y="64" width="170" height="26" rx="13" fill="' + G2 + '"/><text x="385" y="82" text-anchor="middle" font-size="12" font-weight="800" fill="' + N + '">Trailing its index · review</text></g>' +
       '<text x="30" y="276" font-size="13" fill="' + M + '" font-weight="700">MONEY HEALTH · THE MOMENT YOU OPEN THE APP</text>' + hc +
-      '<g transform="translate(372,300)"><rect width="238" height="86" rx="10" fill="' + N2 + '"/><text x="14" y="22" font-size="11" fill="' + M + '" font-weight="700">WHAT TO DO NEXT</text><circle cx="20" cy="42" r="4" fill="' + BAD + '"/><text x="30" y="46" font-size="12" fill="' + W + '">Premium overdue — mark paid</text><circle cx="20" cy="66" r="4" fill="' + G2 + '"/><text x="30" y="70" font-size="12" fill="' + W + '">Equity 63% vs target 50%</text></g>';
+      '<g transform="translate(372,300)"><rect width="238" height="86" rx="10" fill="' + N2 + '"/><text x="14" y="22" font-size="11" fill="' + M + '" font-weight="700">WHAT TO DO NEXT</text><circle cx="20" cy="42" r="4" fill="' + BAD + '"/><text x="30" y="46" font-size="12" fill="' + W + '">Premium overdue, mark paid</text><circle cx="20" cy="66" r="4" fill="' + G2 + '"/><text x="30" y="70" font-size="12" fill="' + W + '">Equity 63% vs target 50%</text></g>';
     return wrap(id, inner, 'Your fund drawn against the same money put into its index, plus six money-health checks');
   };
 
@@ -140,7 +140,7 @@
     }).join('');
     var inner = st(id, css) +
       '<text x="30" y="40" font-size="13" fill="' + M + '" font-weight="700">POLICY CHECK · ₷48,000 A YEAR FOR 25 YEARS, SAME DATES</text>' +
-      '<text x="30" y="66" font-size="14" fill="' + W + '">“LIC New Jeevan Anand” as offered — what does it really earn?</text>' + bars +
+      '<text x="30" y="66" font-size="14" fill="' + W + '">“LIC New Jeevan Anand” as offered, what does it really earn?</text>' + bars +
       '<g class="k" style="animation-name:' + id + 'cov"><text x="30" y="332" font-size="12" fill="' + M + '">Life cover that comes with it:</text><text x="30" y="352" font-size="13" fill="' + W + '">policy ₷10 L · term plan <tspan fill="' + G + '" font-weight="800">₷1.5 Cr</tspan> for the same money</text></g>' +
       // shield + bell on the right
       '<rect x="410" y="56" width="200" height="170" rx="12" fill="' + N2 + '"/><text x="426" y="80" font-size="11" fill="' + M + '" font-weight="700">COVER CHECK</text>' +

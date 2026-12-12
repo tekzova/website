@@ -28,10 +28,10 @@
   var POS2 = []; for (var k2 = 0; k2 < 10; k2++) POS2.push([k2 < 5 ? 70 : 580, 34 + (k2 % 5) * 76]);
 
   var SCENES = [
-    { d: 6500, cap: 'Your money lives in ten different places — and not one of them shows you the whole picture.' },
-    { d: 7500, cap: 'Most money apps fix that by asking for your <b>PAN, OTP and email access</b> — then keep your financial life on their server.' },
+    { d: 6500, cap: 'Your money lives in ten different places, and not one of them shows you the whole picture.' },
+    { d: 7500, cap: 'Most money apps fix that by asking for your <b>PAN, OTP and email access</b>, then keep your financial life on their server.' },
     { d: 5500, cap: '<b>ZovaWealth</b> cuts the cord. It reads your statements on your own phone or PC. Nothing is uploaded.' },
-    { d: 8000, cap: 'In seconds, one honest picture: every fund, deposit, policy and loan — for the whole family.' },
+    { d: 8000, cap: 'In seconds, one honest picture: every fund, deposit, policy and loan, for the whole family.' },
     { d: 8000, cap: 'Then it helps you plan: goals, retirement, a tax-year countdown and a clear answer on that policy.' },
     { d: 6500, cap: 'Download it free. <b>The core stays free for good.</b>' }
   ];
